@@ -1,0 +1,1244 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "E-Commerce API",
+  "dateExported": "2026-12-04T00:00:00.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "05ff6b36-7062-4b63-b379-9a9cdb4df264",
+      "name": "1 Health",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 0
+    },
+    {
+      "_id": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "2 Auth",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "3 Users",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "d8a9b059-ac8c-42cb-9c23-0cd71ea1a103",
+      "name": "4 Categories",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 30000
+    },
+    {
+      "_id": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "5 Products",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 40000
+    },
+    {
+      "_id": "9812c8dd-a6ec-4614-ba72-41a46c5c0c19",
+      "name": "6 Reviews",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 50000
+    },
+    {
+      "_id": "dee000ab-f657-46ba-b61e-0e0db76460e6",
+      "name": "7 Inventory",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 60000
+    },
+    {
+      "_id": "f2642c7d-dc56-4b4b-8689-c9d471c7280c",
+      "name": "8 Cart",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 70000
+    },
+    {
+      "_id": "7315346b-1450-4cc6-9063-32906506b363",
+      "name": "9 Wishlist",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 80000
+    },
+    {
+      "_id": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "10 Orders",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 90000
+    },
+    {
+      "_id": "e765fd13-2e61-4c0e-9d6c-0f62326f8a0f",
+      "name": "11 Reports",
+      "containerId": "",
+      "created": "2026-12-04T00:00:00.000Z",
+      "sortNum": 100000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "57551b8e-8d4b-4ce9-9043-3728229a2496",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "05ff6b36-7062-4b63-b379-9a9cdb4df264",
+      "name": "Health check",
+      "url": "{{baseUrl}}/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "d25b8b1b-6878-4095-a256-65f6b6d6f48f",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Register customer",
+      "url": "{{baseUrl}}/auth/register",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Jane Doe\",\n  \"email\": \"jane@example.com\",\n  \"password\": \"Password@123\",\n  \"role\": \"customer\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "30df3079-1b27-4874-b9dd-24d083a4e229",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Register seller",
+      "url": "{{baseUrl}}/auth/register",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"New Seller\",\n  \"email\": \"newseller@example.com\",\n  \"password\": \"Password@123\",\n  \"role\": \"seller\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "e808b5bc-594a-45a8-bd17-52568a2dab11",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Login Admin (saves token)",
+      "url": "{{baseUrl}}/auth/login",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.accessToken",
+          "action": "setto",
+          "value": "{{adminToken}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"admin@shop.test\",\n  \"password\": \"Password@123\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "5b39794f-4e1f-49c2-9554-c1e471e85b45",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Login Seller 1 (saves token)",
+      "url": "{{baseUrl}}/auth/login",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.accessToken",
+          "action": "setto",
+          "value": "{{sellerToken}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"seller1@shop.test\",\n  \"password\": \"Password@123\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "2339444e-4f70-4c50-943d-b9d557e9d293",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Login Seller 2 (saves token)",
+      "url": "{{baseUrl}}/auth/login",
+      "method": "POST",
+      "sortNum": 60000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.accessToken",
+          "action": "setto",
+          "value": "{{seller2Token}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"seller2@shop.test\",\n  \"password\": \"Password@123\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "f085ec5a-c65b-4c90-b405-334a95bc203a",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Login Customer 1 (saves token)",
+      "url": "{{baseUrl}}/auth/login",
+      "method": "POST",
+      "sortNum": 70000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.accessToken",
+          "action": "setto",
+          "value": "{{customerToken}}"
+        },
+        {
+          "type": "set-env-var",
+          "custom": "json.data.refreshToken",
+          "action": "setto",
+          "value": "{{refreshToken}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"customer1@shop.test\",\n  \"password\": \"Password@123\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "5b41ee26-3e1c-42aa-a7c5-5171bc5d670a",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Login Customer 2 (saves token)",
+      "url": "{{baseUrl}}/auth/login",
+      "method": "POST",
+      "sortNum": 80000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.accessToken",
+          "action": "setto",
+          "value": "{{customer2Token}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"customer2@shop.test\",\n  \"password\": \"Password@123\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "1f83876d-d329-4295-a775-3503ff492fa6",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Get me",
+      "url": "{{baseUrl}}/auth/me",
+      "method": "GET",
+      "sortNum": 90000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "cef9d935-d329-4267-8e76-2b8a385a35be",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Refresh token",
+      "url": "{{baseUrl}}/auth/refresh",
+      "method": "POST",
+      "sortNum": 100000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.accessToken",
+          "action": "setto",
+          "value": "{{customerToken}}"
+        },
+        {
+          "type": "set-env-var",
+          "custom": "json.data.refreshToken",
+          "action": "setto",
+          "value": "{{refreshToken}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "4386dd6d-a5d7-4df7-84ab-b4554f9bf82d",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Logout",
+      "url": "{{baseUrl}}/auth/logout",
+      "method": "POST",
+      "sortNum": 110000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"refreshToken\": \"{{refreshToken}}\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "a5eea149-d23c-4311-855a-5eee66ca62e7",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "1d11e875-f694-4363-a4d5-e3a72ec54b71",
+      "name": "Logout all sessions",
+      "url": "{{baseUrl}}/auth/logout-all",
+      "method": "POST",
+      "sortNum": 120000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "2bca28b5-5186-4b6e-9892-9869f04142ca",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "Update my profile",
+      "url": "{{baseUrl}}/users/me",
+      "method": "PATCH",
+      "sortNum": 130000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Alice Updated\",\n  \"address\": {\n    \"line1\": \"78 Maple Street\",\n    \"city\": \"Springfield\",\n    \"state\": \"State\",\n    \"pincode\": \"400004\"\n  }\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "cfd29e85-e6fd-4bab-b809-f0384733541d",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "Change my password",
+      "url": "{{baseUrl}}/users/me/password",
+      "method": "PATCH",
+      "sortNum": 140000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"currentPassword\": \"Password@123\",\n  \"newPassword\": \"NewPassword@456\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "b42bbd3c-ebf4-46b6-b7d8-822fd154796a",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "List users (admin)",
+      "url": "{{baseUrl}}/users?page=1&limit=10",
+      "method": "GET",
+      "sortNum": 150000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.users[0]._id",
+          "action": "setto",
+          "value": "{{userId}}"
+        }
+      ],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "1a84f089-5cf2-4f5b-904d-04b418332cb9",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "Get user by id (admin)",
+      "url": "{{baseUrl}}/users/{{userId}}",
+      "method": "GET",
+      "sortNum": 160000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "3bd0ce62-0ee1-4688-9dfe-7db7060a2e5f",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "Deactivate user (admin)",
+      "url": "{{baseUrl}}/users/{{userId}}/status",
+      "method": "PATCH",
+      "sortNum": 170000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"isActive\": false\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "a3fc97c2-3e42-4984-8abf-f1a4657634ff",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "cae5a61a-02c8-4799-9f1e-ba32e6e46dc4",
+      "name": "Delete user (admin)",
+      "url": "{{baseUrl}}/users/{{userId}}",
+      "method": "DELETE",
+      "sortNum": 180000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "265b93fd-9764-4b78-8b43-84bb6ce2603e",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "d8a9b059-ac8c-42cb-9c23-0cd71ea1a103",
+      "name": "List categories",
+      "url": "{{baseUrl}}/categories",
+      "method": "GET",
+      "sortNum": 190000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.categories[0]._id",
+          "action": "setto",
+          "value": "{{categoryId}}"
+        }
+      ]
+    },
+    {
+      "_id": "b2bd1c8b-c3e6-4cdb-ae10-2e2b80769cfa",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "d8a9b059-ac8c-42cb-9c23-0cd71ea1a103",
+      "name": "Get category",
+      "url": "{{baseUrl}}/categories/{{categoryId}}",
+      "method": "GET",
+      "sortNum": 200000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "07262eb5-d4bb-4c9b-98ca-bd95af61f65a",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "d8a9b059-ac8c-42cb-9c23-0cd71ea1a103",
+      "name": "Create category (admin)",
+      "url": "{{baseUrl}}/categories",
+      "method": "POST",
+      "sortNum": 210000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.category._id",
+          "action": "setto",
+          "value": "{{newCategoryId}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Smart Wearables\",\n  \"slug\": \"smart-wearables\",\n  \"description\": \"Fitness bands and watches\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "a42fb277-2ede-4f68-a171-c6fff0f7f145",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "d8a9b059-ac8c-42cb-9c23-0cd71ea1a103",
+      "name": "Update category (admin)",
+      "url": "{{baseUrl}}/categories/{{newCategoryId}}",
+      "method": "PATCH",
+      "sortNum": 220000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"description\": \"Updated description\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "a41332fa-138f-40fa-80b6-c77d7c99017b",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "d8a9b059-ac8c-42cb-9c23-0cd71ea1a103",
+      "name": "Delete category (admin)",
+      "url": "{{baseUrl}}/categories/{{newCategoryId}}",
+      "method": "DELETE",
+      "sortNum": 230000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "2f8f9707-74d7-4a0a-9483-c5c1cb1d70da",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "List products (search/filter/sort)",
+      "url": "{{baseUrl}}/products?search=headphones&minPrice=10&maxPrice=500&inStock=true&sort=-price&page=1&limit=10",
+      "method": "GET",
+      "sortNum": 240000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "7d8c6b40-63de-414b-86b4-0058064e9eda",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "List products by category",
+      "url": "{{baseUrl}}/products?category={{categoryId}}&sort=rating",
+      "method": "GET",
+      "sortNum": 250000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "dd98eb83-feb6-45d1-8044-091d5a564e36",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "Get product",
+      "url": "{{baseUrl}}/products/{{productId}}",
+      "method": "GET",
+      "sortNum": 260000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "16a0c813-485f-472a-a893-d54a7485e834",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "My products (seller)",
+      "url": "{{baseUrl}}/products/mine",
+      "method": "GET",
+      "sortNum": 270000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.products[0]._id",
+          "action": "setto",
+          "value": "{{productId}}"
+        }
+      ],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "be55fd91-884a-40d7-a433-d4c0f8ef159c",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "Create product (seller)",
+      "url": "{{baseUrl}}/products",
+      "method": "POST",
+      "sortNum": 280000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.product._id",
+          "action": "setto",
+          "value": "{{productId}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Wireless Gaming Headset\",\n  \"description\": \"Ultra low latency 7.1 surround sound headset.\",\n  \"priceCents\": 12999,\n  \"category\": \"{{categoryId}}\",\n  \"stock\": 25,\n  \"lowStockThreshold\": 5,\n  \"imageUrl\": \"https://picsum.photos/seed/headset/600/450\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "8b9f8824-5325-44c0-ae4b-e7c958ae2278",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "Update product (seller)",
+      "url": "{{baseUrl}}/products/{{productId}}",
+      "method": "PATCH",
+      "sortNum": 290000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"priceCents\": 11999\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "ad0c0f25-9135-437f-958f-2a0d2686ecf7",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "ec2d2790-ce91-4efe-8c50-80a40873246e",
+      "name": "Delete product (seller)",
+      "url": "{{baseUrl}}/products/{{productId}}",
+      "method": "DELETE",
+      "sortNum": 300000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "7f5a000c-4582-45ae-abb6-d09d7124e591",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "9812c8dd-a6ec-4614-ba72-41a46c5c0c19",
+      "name": "List reviews of a product",
+      "url": "{{baseUrl}}/products/{{productId}}/reviews",
+      "method": "GET",
+      "sortNum": 310000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "1b1d271d-ee48-427e-af8f-926b43cdfa02",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "9812c8dd-a6ec-4614-ba72-41a46c5c0c19",
+      "name": "Add / update my review (customer)",
+      "url": "{{baseUrl}}/products/{{productId}}/reviews",
+      "method": "POST",
+      "sortNum": 320000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"rating\": 5,\n  \"comment\": \"Excellent product!\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "bfc5dfbb-17e4-44a6-a094-84761b3d5a37",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "9812c8dd-a6ec-4614-ba72-41a46c5c0c19",
+      "name": "Delete my review (customer)",
+      "url": "{{baseUrl}}/products/{{productId}}/reviews",
+      "method": "DELETE",
+      "sortNum": 330000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "a690d4a0-8ca5-43dc-b556-169e61ad1634",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "dee000ab-f657-46ba-b61e-0e0db76460e6",
+      "name": "Low stock list (seller)",
+      "url": "{{baseUrl}}/inventory/low-stock",
+      "method": "GET",
+      "sortNum": 340000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "7a11c14b-106d-4d91-af49-f14e8081ebe7",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "dee000ab-f657-46ba-b61e-0e0db76460e6",
+      "name": "Adjust stock by delta (seller)",
+      "url": "{{baseUrl}}/inventory/{{productId}}/stock",
+      "method": "PATCH",
+      "sortNum": 350000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"delta\": 10\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "31362df7-3d39-48f0-9a05-4420811e2016",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "dee000ab-f657-46ba-b61e-0e0db76460e6",
+      "name": "Set stock (seller)",
+      "url": "{{baseUrl}}/inventory/{{productId}}/stock",
+      "method": "PATCH",
+      "sortNum": 360000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"set\": 50\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "987563bd-feb8-4921-b885-89db22961511",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "f2642c7d-dc56-4b4b-8689-c9d471c7280c",
+      "name": "Get cart",
+      "url": "{{baseUrl}}/cart",
+      "method": "GET",
+      "sortNum": 370000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "83a503aa-bea4-420d-8226-d5093ac65057",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "f2642c7d-dc56-4b4b-8689-c9d471c7280c",
+      "name": "Add item",
+      "url": "{{baseUrl}}/cart/items",
+      "method": "POST",
+      "sortNum": 380000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"productId\": \"{{productId}}\",\n  \"quantity\": 2\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "4ab66754-c860-4928-b320-fdfc78027e9d",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "f2642c7d-dc56-4b4b-8689-c9d471c7280c",
+      "name": "Update item quantity",
+      "url": "{{baseUrl}}/cart/items/{{productId}}",
+      "method": "PATCH",
+      "sortNum": 390000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"quantity\": 3\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "70347275-e0ac-4181-bff3-275e8cbef88e",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "f2642c7d-dc56-4b4b-8689-c9d471c7280c",
+      "name": "Remove item",
+      "url": "{{baseUrl}}/cart/items/{{productId}}",
+      "method": "DELETE",
+      "sortNum": 400000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "b1feec2a-4605-4217-bf7b-8fb1edafd696",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "f2642c7d-dc56-4b4b-8689-c9d471c7280c",
+      "name": "Clear cart",
+      "url": "{{baseUrl}}/cart",
+      "method": "DELETE",
+      "sortNum": 410000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "3c9b33d3-886d-4ec6-be02-99495302f583",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "7315346b-1450-4cc6-9063-32906506b363",
+      "name": "Get wishlist",
+      "url": "{{baseUrl}}/wishlist",
+      "method": "GET",
+      "sortNum": 420000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "c4dd069d-e181-4d79-8c0a-bc73237d6a0b",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "7315346b-1450-4cc6-9063-32906506b363",
+      "name": "Add to wishlist",
+      "url": "{{baseUrl}}/wishlist",
+      "method": "POST",
+      "sortNum": 430000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"productId\": \"{{productId}}\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "955c311b-b8ea-42bf-8a46-d6f59ae834b7",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "7315346b-1450-4cc6-9063-32906506b363",
+      "name": "Remove from wishlist",
+      "url": "{{baseUrl}}/wishlist/{{productId}}",
+      "method": "DELETE",
+      "sortNum": 440000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "cb5a0e63-6867-467c-91ee-d5f3aae0aca7",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "Checkout",
+      "url": "{{baseUrl}}/orders/checkout",
+      "method": "POST",
+      "sortNum": 450000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [
+        {
+          "type": "set-env-var",
+          "custom": "json.data.orders[0]._id",
+          "action": "setto",
+          "value": "{{orderId}}"
+        }
+      ],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"delivery\": {\n    \"name\": \"Jane Doe\",\n    \"phone\": \"+1-555-0199\",\n    \"line1\": \"456 Market St, Apt 2B\",\n    \"city\": \"Seattle\",\n    \"state\": \"WA\",\n    \"pincode\": \"98101\"\n  }\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "efc50e96-3171-4fef-bc84-84c41d22a7e2",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "List orders (customer)",
+      "url": "{{baseUrl}}/orders?page=1&limit=10",
+      "method": "GET",
+      "sortNum": 460000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "11bdec96-245f-488e-aa24-17161e8944be",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "List orders (seller)",
+      "url": "{{baseUrl}}/orders?status=PENDING",
+      "method": "GET",
+      "sortNum": 470000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "45c37e72-29f9-4403-b980-a15b30bce3e6",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "Get order",
+      "url": "{{baseUrl}}/orders/{{orderId}}",
+      "method": "GET",
+      "sortNum": 480000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "9db03cd8-12a2-4e30-bad6-3dd8f573872b",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "Confirm order (seller)",
+      "url": "{{baseUrl}}/orders/{{orderId}}/status",
+      "method": "PATCH",
+      "sortNum": 490000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"status\": \"CONFIRMED\",\n  \"note\": \"Payment verified\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "6470fa06-9f32-4873-9a49-afa98a28e2ca",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "Ship order (seller)",
+      "url": "{{baseUrl}}/orders/{{orderId}}/status",
+      "method": "PATCH",
+      "sortNum": 500000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"status\": \"SHIPPED\",\n  \"note\": \"Dispatched\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "1d7efa74-ee34-4d1b-bd32-cf65faf84f96",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "Deliver order (seller)",
+      "url": "{{baseUrl}}/orders/{{orderId}}/status",
+      "method": "PATCH",
+      "sortNum": 510000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"status\": \"DELIVERED\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "739c42a5-6bbc-4b6b-8674-109056725b1b",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "76bd87f6-6285-47c1-8692-1b0a6cd3e454",
+      "name": "Cancel order",
+      "url": "{{baseUrl}}/orders/{{orderId}}/cancel",
+      "method": "POST",
+      "sortNum": 520000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"note\": \"Changed my mind\"\n}",
+        "form": []
+      },
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{customerToken}}"
+      }
+    },
+    {
+      "_id": "d75794d1-d9c5-481e-96a5-7c877f7d9702",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "e765fd13-2e61-4c0e-9d6c-0f62326f8a0f",
+      "name": "Sales summary (seller)",
+      "url": "{{baseUrl}}/reports/sales-summary?groupBy=day",
+      "method": "GET",
+      "sortNum": 530000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{sellerToken}}"
+      }
+    },
+    {
+      "_id": "94f5d23b-5769-4169-ac7e-654429bc1239",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "e765fd13-2e61-4c0e-9d6c-0f62326f8a0f",
+      "name": "Best selling (admin)",
+      "url": "{{baseUrl}}/reports/best-selling?limit=5",
+      "method": "GET",
+      "sortNum": 540000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    },
+    {
+      "_id": "22d6203e-a145-469f-b7f2-4f68018bcb45",
+      "colId": "b320dfcc-6e3b-436b-be68-4052603c8db4",
+      "containerId": "e765fd13-2e61-4c0e-9d6c-0f62326f8a0f",
+      "name": "Inventory summary (admin)",
+      "url": "{{baseUrl}}/reports/inventory-summary",
+      "method": "GET",
+      "sortNum": 550000,
+      "created": "2026-12-04T00:00:00.000Z",
+      "modified": "2026-12-04T00:00:00.000Z",
+      "headers": [],
+      "params": [],
+      "tests": [],
+      "auth": {
+        "type": "bearer",
+        "bearer": "{{adminToken}}"
+      }
+    }
+  ]
+}

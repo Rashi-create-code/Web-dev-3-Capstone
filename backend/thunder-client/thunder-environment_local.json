@@ -1,0 +1,60 @@
+{
+  "_id": "61d7a3ad-8abf-4ccc-82b2-4cc8da13e84c",
+  "name": "E-Commerce Local",
+  "default": true,
+  "global": false,
+  "local": false,
+  "sortNum": 10000,
+  "created": "2026-12-04T00:00:00.000Z",
+  "modified": "2026-12-04T00:00:00.000Z",
+  "data": [
+    {
+      "name": "baseUrl",
+      "value": "http://localhost:5000/api/v1"
+    },
+    {
+      "name": "adminToken",
+      "value": ""
+    },
+    {
+      "name": "sellerToken",
+      "value": ""
+    },
+    {
+      "name": "seller2Token",
+      "value": ""
+    },
+    {
+      "name": "customerToken",
+      "value": ""
+    },
+    {
+      "name": "customer2Token",
+      "value": ""
+    },
+    {
+      "name": "refreshToken",
+      "value": ""
+    },
+    {
+      "name": "categoryId",
+      "value": ""
+    },
+    {
+      "name": "productId",
+      "value": ""
+    },
+    {
+      "name": "orderId",
+      "value": ""
+    },
+    {
+      "name": "userId",
+      "value": ""
+    },
+    {
+      "name": "newCategoryId",
+      "value": ""
+    }
+  ]
+}
