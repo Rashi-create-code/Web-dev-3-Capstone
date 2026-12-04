@@ -41,6 +41,18 @@ if (env.NODE_ENV !== 'test') {
 }
 app.use(requestLogger);
 
+// Root status endpoint
+app.get('/', (req, res) => {
+  return sendSuccess(res, {
+    statusCode: 200,
+    message: 'E-Commerce API is running',
+    data: {
+      health: '/health',
+      api: '/api/v1'
+    }
+  });
+});
+
 // Root health check endpoint
 app.get('/health', (req, res) => {
   return sendSuccess(res, {
